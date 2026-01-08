@@ -22,3 +22,18 @@ A Python CLI tool that extracts and summarizes PDF documents using the OpenAI AP
 git clone https://github.com/yourusername/ai-pdf-summarizer.git
 cd ai-pdf-summarizer
 pip install -r requirements.txt
+```
+## Create a .env file
+
+OPENAI_API_KEY = your_api_key_here
+
+## Usage
+```bash
+python ResumeReader.py resume.pdf
+```
+## Optional Argument
+
+```bash
+-l 200  # max summary length
+-c 4000 # chunk size 
+-o output.txt # save summary to file
