@@ -1,8 +1,0 @@
-argparse
-os
-sys
-pathlib
-typing
-PyPDF2
-openai
-dotenv
